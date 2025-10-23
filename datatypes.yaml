@@ -1,0 +1,17 @@
+  - name: Datatypes in ansible
+    hosts: localhost
+    vars:
+    - AGE: 23
+    - NAME: "Nikesh"
+    - isDevops: true
+    - SKILLS:
+      - shell
+      - ansible
+      - docker
+    - Experience:
+        Devops: 5
+        AWS: 5
+    tasks:
+    - name: age of the person
+      ansible.builtin.debug:
+        msg: {{AGE}}
